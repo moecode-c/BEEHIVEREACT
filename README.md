@@ -9,6 +9,8 @@ This repo rebuilds the Angular frontend in React while keeping the existing Node
 
 ## Development
 
+hello
+
 1) Install dependencies:
 
 ```bash
